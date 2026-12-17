@@ -1,4 +1,5 @@
 ![Second Earth Selection Board](design/banner.png)
+# 🪐 Second Earth Selection Board
 > **Where should a flagship space telescope look first?**
 
 A Power BI report that screens **6,470 confirmed exoplanets**, defines what "Earth-like" means, and shortlists **21 candidates**. They are ranked by how strong the evidence is, and the uncertainty of every value is shown, not hidden.
